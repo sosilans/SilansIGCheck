@@ -1,0 +1,14 @@
+{
+  "name": "silans-ig-check",
+  "version": "2.0.0",
+  "private": true,
+  "scripts": {
+    "test": "node --test tests/panel.test.cjs tests/queue.test.cjs"
+  },
+  "devDependencies": {
+    "jsdom": "22.1.0"
+  },
+  "engines": {
+    "node": ">=22"
+  }
+}
